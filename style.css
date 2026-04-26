@@ -20,7 +20,7 @@ body {
 
 /* Контейнер резюме ("папір") */
 .cv-paper {
-    background-color: #fff;
+    background-color: #dff6ff;
     width: 210mm; /* A4 width placeholder */
     max-width: 900px;
     margin: 0 auto;
