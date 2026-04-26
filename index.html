@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Diana Denysevych</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-btn">☀️/🌙</button>
+    <div class="cv-paper">
+        <header class="cv-top-band">
+            <span class="left">Diana Denysevych</span>
+            <span class="right">KB-203</span>
+        </header>
+        <div class="cv-header-content">
+            <div class="profile-pic-container">
+                <img src="фото я.jpg" alt="Profile of Diana Denysevych" class="profile-pic">
+            </div>
+            <div class="contact-block">
+                <h1 class="main-name">DIANA<br>DENYSEVYCH</h1>
+                <p>Zhasmynova Street, Lviv 79000, Ukraine</p>
+                <p>Mobile: +380637679466</p>
+                <p>Single</p>
+                <p>18th November, 2006</p>
+                <p>Ukrainian</p>
+                <p class="email-link">
+                    <a href="mailto:diana.denysevych.kb.2024@lpnu.ua">diana.denysevych.kb.2024@lpnu.ua</a>
+                </p>
+                <button id="open-feedback-btn" class="cv-contact-btn">Send Message</button>
+            </div>
+        </div>
+        <hr class="cv-separator">
+        <main class="cv-main-columns">
+            <div class="left-column">
+                <section class="cv-section">
+                    <h2 class="section-title">OBJECTIVE</h2>
+                    <p>To obtain a position in cybersecurity that will allow me to apply my strong analytical skills, technical knowledge, and attention to detail to protect information systems and contribute to a secure digital environment.</p>
+                </section>
+                <section class="cv-section">
+                    <h2 class="section-title">EDUCATION</h2>
+                    <div class="education-item">
+                        <p class="date">2013-2024</p>
+                        <p>Lyceum No1, Varash, Ukraine . Certificate</p>
+                    </div>
+                    <div class="education-item">
+                        <p class="date">2024-2028</p>
+                        <p>Lviv Polytechnic National University, Lviv, Ukraine</p>
+                    </div>
+                </section>
+
+                <section class="cv-section">
+                    <h2 class="section-title">QUALIFICATIONS</h2>
+                    <p>Bachelor’s degree in Cybersecurity and Information Protection: PN No 30044 (2024 – 2028 Lviv Polytechnic National University . Institute of Computer Technologies, Automation and Metrology (ICTA))</p>
+                </section>
+            </div>
+            <div class="right-column">
+                <section class="cv-section">
+                    <h2 class="section-title">WORK EXPERIENCE</h2>
+                    <p><strong>Position:</strong> SecureNet Solutions LLC, Lviv, Ukraine</p>
+                    <p><strong>1. Junior Cybersecurity Specialist</strong></p>
+                    <p><strong>Responsibilities:</strong></p>
+                    <ul class="responsibilities-list">
+                        <li>checking network activity and looking for anything suspicious;</li>
+                        <li>helping to find and fix weak spots in the system;</li>
+                        <li>taking part in small security investigations and writing simple reports;</li>
+                        <li>setting up antivirus, firewalls, and other protection tools;</li>
+                        <li>working with the IT team to follow security rules and policies;</li>
+                        <li>checking who has access to data and helping protect accounts;</li>
+                        <li>strong skills in Wireshark, Kali Linux, Excel, and basic Python for simple tasks;</li>
+                    </ul>
+                </section>
+                <section class="cv-section">
+                    <h2 class="section-title">SPECIAL/ADDITIONAL SKILLS</h2>
+                    <p>Strong command of PYTHON, SQL, EXCEL, and other database products. Familiar with cybersecurity principles, Project Management, HTML, and AWS (integrated). Computer literate with strong system navigation skills . Strong attention to detail in system monitoring and reporting . Ability to work under pressure and in a team. Good communication skills. I have A2 proficiency in English and B2 proficiency in Polish.</p>
+                </section>
+                <section class="cv-section">
+                    <h2 class="section-title">REFERENCES</h2>
+                    <p>References are available upon request.</p>
+                </section>
+            </div>
+        </main>
+    </div>
+    <nav class="subtle-bottom-nav">
+        <a href="#cv-main-columns">Resume</a> |
+        <a href="#comments-section">Comments</a>
+    </nav>
+    <section id="comments-section" class="comments-container">
+        <h2>Comments</h2>
+        <div id="comments-list">
+            <p>Loading comments...</p>
+        </div>
+    </section>
+    <footer id="site-footer">
+        <h3>LocalStorage Info</h3>
+        <p id="storage-info">Loading...</p>
+    </footer>
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <h2>Send Message</h2>
+            <form action="https://formspree.io/f/xykblabe" method="POST">
+                <label for="modal-name">Name:</label>
+                <input type="text" id="modal-name" name="name" required placeholder="Your name">
+                <label for="modal-email">Email:</label>
+                <input type="email" id="modal-email" name="email" required placeholder="Your email">
+                <label for="modal-phone">Mobile Phone:</label>
+                <input type="tel" id="modal-phone" name="phone" required placeholder="+380...">
+                <label for="modal-message">Message:</label>
+                <textarea id="modal-message" name="message" rows="4" required placeholder="Your message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
